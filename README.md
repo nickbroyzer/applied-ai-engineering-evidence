@@ -9,10 +9,7 @@ AI-assisted delivery reliable — and the code, with its tests.
 
 The systems themselves are private. This is what can be shown.
 
-**Status:** Zelbi is live on the App Store (iPhone) since 2026-11-04. As of
-2026-11-16: 37 sign-ups and 16 listings from 4 people in the first 12 days after
-launch, and no real pickup completed yet. My own and test accounts are excluded
-from those figures.
+**Status:** Zelbi is live on the App Store (iPhone) since 2026-11-04.
 
 **Full repository walkthrough available on request during interviews.**
 

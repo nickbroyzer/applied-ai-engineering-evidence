@@ -217,7 +217,6 @@ verifiable on request.
 | Claim | Proof | Test | Decision | Verification |
 |---|---|---|---|---|
 | Live on the App Store (iPhone) since 2026-11-04 | [`README.md`](README.md) status line | — | — | [fact check](verification/draft-fact-check-2026-11-17.md) row 05-n: approval commit `5a066b85` (2026-11-03), release recorded 2026-11-04 in the private current-state file |
-| As of 2026-11-16: 37 sign-ups and 16 listings from 4 people in 12 days; no real pickup completed; my own and test accounts excluded | [`README.md`](README.md) status line | — | — | ⚑ stated by me from the production database; not re-derived in this repository, which holds no production data |
 | 2,484 commits, 188 active days, 74 migrations, 639 numbered decisions | [`README.md`](README.md) numbers table | — | — | [`repo-metrics-2026-11-17.md`](verification/repo-metrics-2026-11-17.md) verbatim session |
 | 2,565 backend tests passed locally from a clean checkout, network blocked | [`pytest-summary-2026-11-17.txt`](verification/pytest-summary-2026-11-17.txt) | the whole backend suite | — | the verbatim run, exit 0 |
 | CI runs the backend suite and the mobile Node tests on every push: `2554 passed, 11 skipped`, and 133 Node tests | [`ci-run-2026-11-17.md`](verification/ci-run-2026-11-17.md) | the whole backend suite; three `mobile/utils/*.test.mjs` files | — | run `44041033625` at `4772472b`, both jobs success |
