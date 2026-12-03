@@ -24,10 +24,11 @@ kept beside them as history.
 |---|---|
 | **2,484** | commits, one Git author, 2026-04-09 → 2026-11-16 |
 | **188** | active development days (222 calendar days) |
-| **2,565** | backend tests, passed locally on 2026-11-17 from a clean checkout with outbound network blocked at the socket layer — [verbatim run](verification/pytest-summary-2026-11-17.txt). On CI at the same commit: `2554 passed, 11 skipped` — the 11 need a GeoLite2 file the runner doesn't have — [CI run](verification/ci-run-2026-11-17.md) |
+| **2,586** | backend tests, passed locally on 2026-12-02 at commit `e8bf8f0f` ([summary](verification/pytest-summary-2026-12-02.txt)). The first full run that day had one failure (`test_geoip.py::test_fresh_file_is_not_downloaded`); the rerun passed all 2,586. Earlier: 2,565 on 2026-11-17 from a clean checkout with outbound network blocked at the socket layer ([verbatim run](verification/pytest-summary-2026-11-17.txt)); on CI at that commit `2554 passed, 11 skipped`, the 11 need a GeoLite2 file the runner does not have ([CI run](verification/ci-run-2026-11-17.md)) |
 | **74** | Alembic migrations |
 | **639** | numbered decisions in the log; 61 published here |
-| **22 / 22** | golden evaluation cases, **0 leak failures** — and you can run it yourself: [`runnable/knowledge-eval/`](runnable/knowledge-eval/) |
+| **22 / 22** | golden evaluation cases, **0 leak failures** — and you can run it yourself: [`runnable/knowledge-eval/`](runnable/knowledge-eval/). Re-run 2026-12-02 on keyword-only and embeddings retrieval, 22/22 with 0 leaks in both ([results](verification/help-golden-2026-12-02.md)) |
+| **18 → 21** | of 24 real help questions with the right article first, keyword search alone vs. keyword plus embeddings, 2026-12-02 ([results](verification/help-real24-2026-12-02.md)). These questions were used to tune the search, so this is not an independent test |
 
 ## The system
 

@@ -59,7 +59,7 @@ with no mobile caller, deleted as dead code on 2026-10-03.
 Counts that differ by method rather than being wrong, each stated with its
 method:
 
-- **Backend tests:** 1,217 `def test_` functions; **1,265 collected and passed**.
+- **Backend tests:** 1,217 `def test_` functions; **1,265 collected and passed** at the September audit commit (2,586 passed on 2026-12-02).
 - **Knowledge tests:** 109 `def test_` or 114 collected.
 - **Payment tests:** 92 in the six files published in September, 118 across nine
   files (96 / 122 collected).
@@ -84,8 +84,8 @@ Node test files for pure-logic modules (the arrival rule, the foreground poll
 and the foreground update: 133 tests, run on CI). There are no screen,
 component or web tests. Mobile surfaces are verified by recorded device walks —
 each screen and flow walked on a physical device with the result logged in the
-decision log and backlog (see 05-process/verification-gates.md). The 2,565
-figure is always written as "2,565 **backend** tests". (At `3413d028` the
+decision log and backlog (see 05-process/verification-gates.md). The 2,586
+figure is always written as "2,586 **backend** tests". (At `3413d028` the
 mobile tree still held the Expo template's single `StyledText-test.js`; it was
 deleted as dead code.)
 

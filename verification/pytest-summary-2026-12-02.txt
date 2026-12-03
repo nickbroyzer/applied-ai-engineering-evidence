@@ -1,0 +1,14 @@
+# Backend test suite, 2026-12-02
+# Repository: zelbi.ai (private), commit e8bf8f0f411eab7f066b86cf84598ce9d1659fb5
+# Source files (private repo): backend/test-results/pytest-full-2026-12-02.txt and
+# pytest-full-2026-12-02-rerun.txt, saved in zelbi.ai commit d96407dd.
+# Full outputs are about 110 KB each; the final lines are copied here unchanged.
+#
+# First full run, final line and the one failure:
+FAILED tests/test_geoip.py::test_fresh_file_is_not_downloaded - AssertionErro...
+1 failed, 2585 passed, 2459 warnings in 162.21s (0:02:42)
+exit code: 1
+#
+# Rerun, final lines:
+2586 passed, 2459 warnings in 152.22s (0:02:32)
+exit code: 0

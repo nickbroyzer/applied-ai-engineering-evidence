@@ -16,7 +16,7 @@ commits, tests and decisions. One line per study: its title, then its
 
 06. [Live Activities: a 200 that means nothing](06-live-activities-a-200-that-means-nothing.md) — Apple answers 200 to an update for a lock-screen card the phone no longer shows. The server trusted its own records and its 200s, so it held back an arrival banner for a card that wasn't there. The fix was to make the phone report what it really has, then to send the card or a banner for each moment, never both and never neither.
 
-07. [Help search: fix the content first, then add vectors](07-help-search-fix-the-content-first-then-add-vectors.md) — a 24-question test of the in-app help found 6 refusals and 4 answers from the wrong article. Rewriting the articles came first and got refusals down to 2. Adding meaning-based search got them to 0, with the right article first on all 24. It went live only together with cost and abuse limits.
+07. [Help search: fix the content first, then add vectors](07-help-search-fix-the-content-first-then-add-vectors.md) — a September test of the in-app help found 6 refusals; the articles were rewritten first, then meaning search was added, and a 2026-12-02 re-run measured the right article first on 21 of 24, up from 18 with keyword search alone.
 
 08. [The support agent: 4 of 10, then 9 of 10, then 4 of 4](08-the-support-agent-4-of-10-then-9-of-10-then-4-of-4.md) — a Claude agent reviews trust-and-safety reports and proposes a decision for a person to approve. Its first scored round got 4 of 10 right, by handing hard cases back. Its reasons were saved, before any fix, in its own words. After the fixes it scored 9 of 10, then 4 of 4 on a new kind of case.
 

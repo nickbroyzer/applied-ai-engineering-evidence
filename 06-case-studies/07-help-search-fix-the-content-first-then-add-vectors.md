@@ -1,6 +1,6 @@
 # 7. Help search: fix the content first, then add vectors
 
-**In short:** a 24-question test of the in-app help found 6 refusals and 4 answers from the wrong article. Rewriting the articles came first and got refusals down to 2. Adding meaning-based search got them to 0, with the right article first on all 24. It went live only together with cost and abuse limits.
+**In short:** a September test of the in-app help on 24 real questions found 6 refusals and 4 answers from the wrong article. Rewriting the articles came first and got refusals down to 2. Adding meaning-based search got them to 0. A re-run on 2026-12-02 against a saved answer key measured the right article first on 21 of 24, up from 18 with keyword search alone. It went live only together with cost and abuse limits.
 
 ## What the test found
 In Session 463, 24 real questions were put to Ask Zelbi Help. The results:
@@ -23,7 +23,7 @@ VECTOR_SIMILARITY_FLOOR = 0.45
 fused[item.chunk_id] = fused.get(item.chunk_id, 0.0) + 1.0 / (RRF_K + rank)
 ```
 
-The 0.45 floor was calibrated on 24 real and 5 off-topic questions. Any embedding failure (no key, network, rate limit) falls back to text-only search. **Result:** 0 refusals, the right article first on all 24, off-topic questions still refused, the golden set 22/22 with 0 leaks, and 114 knowledge tests passing (D537; the test count is recorded in the project backlog).
+The 0.45 floor was calibrated on 24 real and 5 off-topic questions. Any embedding failure (no key, network, rate limit) falls back to text-only search. **Result:** 0 refusals, off-topic questions still refused, the golden set 22/22 with 0 leaks, and 114 knowledge tests passing (D537; the test count is recorded in the project backlog). The decision log also recorded the right article first on all 24; that run was not saved and could not be reproduced. The 2026-12-02 re-run measured 21 of 24, against 18 of 24 for keyword search alone ([results](../verification/help-real24-2026-12-02.md)).
 
 ## Step 3: it can't run up the bill
 Help now costs money per question, so it shipped only with limits (D538):
@@ -40,7 +40,7 @@ The embedding half now has automated tests: 7 in `test_knowledge_hybrid_path.py`
 - an embedding failure falls back to text only;
 - at the daily ceiling it uses text only, and one call below it still uses vectors.
 
-Two limits remain, stated plainly. The 24-question before-and-after result comes from the project's decision log; the run itself was not saved as a file. And the recorded 22/22 golden evaluations ran on text-only retrieval.
+Limits, stated plainly. The September before-and-after figures come from the project's decision log; those runs were not saved as files. The 2026-12-02 re-run is saved, but its 24 questions were used to tune the search, so it is not an independent test. The golden set now passes 22/22 with 0 leaks on both keyword-only and embeddings retrieval ([results](../verification/help-golden-2026-12-02.md)).
 
 ## What this shows
 The first fix for a retrieval problem was the documents. Vectors came second, were measured before and after, and shipped behind cost controls.

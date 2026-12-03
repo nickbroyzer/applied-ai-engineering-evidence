@@ -152,6 +152,6 @@ description rather than on published code.
 
 - **No CI workflow** at this commit. The suite was run manually at session close.
 - **No Docker configuration** in the repository at this commit.
-- **No automated tests on mobile or web.** All 1,265 tests are backend.
+- **No automated tests on mobile or web.** All 1,265 tests at this commit are backend (2,586 backend tests on 2026-12-02).
 
 See [`tradeoffs.md`](tradeoffs.md) and [`../LIMITATIONS.md`](../LIMITATIONS.md).

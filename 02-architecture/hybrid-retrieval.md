@@ -62,11 +62,15 @@ The floor was calibrated on real questions: help questions that rely on meaning
 alone scored 0.48 and up; off-topic ones topped out at 0.40
 (`retrieval.py:52-54`).
 
-**Why it was added.** On a set of 24 real help questions, text-only retrieval
-refused 6 and put the right article first on about 14. With meaning search fused
-in: no refusals, and the right article first on all 24. That measurement is
-recorded in the decision log (D537, not published here); it was not re-run for
-this repository and is not part of the golden eval.
+**Why it was added.** On 24 real help questions, re-run on 2026-12-02 against a
+saved answer key, keyword search alone put the right article first on 18 and
+refused 2. With meaning search fused in, it put the right article first on 21
+and refused none; one question it could have declined ("can I sell things on
+zelbi") was answered from the wrong article. These questions were used to tune
+the search, so this is not an independent test. Results:
+[`../verification/help-real24-2026-12-02.md`](../verification/help-real24-2026-12-02.md).
+The September figures in the decision log (D537) were not saved as files and
+could not be reproduced, so they are no longer quoted here.
 
 ## Cost and failure: the path is optional
 

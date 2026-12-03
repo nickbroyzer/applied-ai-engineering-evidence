@@ -21,7 +21,8 @@ the manual habit slips again.
 
 **What is never claimed:** "every change was test-gated." It is a prohibited
 phrasing, and the honest sentence is "1,265 backend tests, green from a clean
-checkout at the audited commit."
+checkout at the audited commit." That was the September audit; on 2026-12-02
+the figure is 2,586 backend tests.
 
 ## Client-trusted arrival confirmation
 
@@ -65,10 +66,11 @@ answer is still composed by code from retrieved text; no model writes it. See
 [`hybrid-retrieval.md`](hybrid-retrieval.md).
 
 **What changed the call:** lexical search refused real questions phrased in
-words the policy documents do not use. On a 24-question set of real help
-questions, text-only search refused 6 and put the right article first on about
-14; with meaning search fused in, it refused none and put the right article
-first on all 24 (D537, not published here). A calibrated similarity floor (0.45)
+words the policy documents do not use. On 24 real help questions re-run on
+2026-12-02, keyword search alone put the right article first on 18; with
+meaning search fused in, 21, with no refusals (one question it could have
+declined got the wrong article). The set was used for tuning, so it is not an
+independent test ([results](../verification/help-real24-2026-12-02.md)). A calibrated similarity floor (0.45)
 decides when a meaning match alone is strong enough to answer.
 
 **The cost:** a paid external call per question, a dependency that can fail,
