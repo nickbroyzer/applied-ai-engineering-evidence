@@ -13,10 +13,11 @@ The systems themselves are private. This is what can be shown.
 
 **Full repository walkthrough available on request during interviews.**
 
-## Six verified numbers
+## Seven verified numbers
 
-Every one re-derived on 2026-11-17 at commit `4772472b`, with the command that
-produced it in [`verification/repo-metrics-2026-11-17.md`](verification/repo-metrics-2026-11-17.md).
+Inventory metrics are dated November 17, 2026, re-derived at commit `4772472b` with the
+commands in [`verification/repo-metrics-2026-11-17.md`](verification/repo-metrics-2026-11-17.md);
+backend test and retrieval results were updated December 2, 2026. Each row links to its supporting record.
 The October figures, at `8875721`, and the September figures, at `3413d028`, are
 kept beside them as history.
 
@@ -162,13 +163,13 @@ Every removal is itemised with file and line range in
 
 ## Honesty notes
 
-This is software in active development, live for less than two weeks, with
+This is software in active development, with
 little real use yet. CI runs the backend suite and the mobile Node tests on
 every push ([`verification/ci-run-2026-11-17.md`](verification/ci-run-2026-11-17.md));
 beyond those three Node test files there are no automated mobile tests — every mobile surface is verified by a recorded device walk (see 05-process/verification-gates.md); the double-capture guards are read-then-write
 with no row lock on the capture path; arrival confirmation is client-reported.
 The embedding half of Help search now has tests, with the embedding provider
-stubbed, but the recorded evals are text-only. Block enforcement is 17 helper
+stubbed, and the December 2 recorded evaluations cover keyword-only and embeddings retrieval, as linked above. Block enforcement is 17 helper
 call sites plus 4 inlined feed queries; an earlier résumé draft said "sixteen
 call sites", the résumé states no count, and [`LIMITATIONS.md`](LIMITATIONS.md)
 shows the command.
