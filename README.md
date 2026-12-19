@@ -15,7 +15,7 @@ The systems themselves are private. This is what can be shown.
 
 ## Second project, fully public: ai-ops-platform
 
-Everything above is evidence about private systems. This one is open source end to end:
+Everything else here is evidence about private systems. This one is open source end to end:
 **[github.com/nickbroyzer/ai-ops-platform](https://github.com/nickbroyzer/ai-ops-platform)**.
 
 A reference build for a made-up distributor: a Model Context Protocol (MCP) server, a LangGraph
