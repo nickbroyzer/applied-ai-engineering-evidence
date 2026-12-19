@@ -13,6 +13,27 @@ The systems themselves are private. This is what can be shown.
 
 **Full repository walkthrough available on request during interviews.**
 
+## Second project, fully public: ai-ops-platform
+
+Everything above is evidence about private systems. This one is open source end to end:
+**[github.com/nickbroyzer/ai-ops-platform](https://github.com/nickbroyzer/ai-ops-platform)**.
+
+A reference build for a made-up distributor: a Model Context Protocol (MCP) server, a LangGraph
+agent that can only draft actions for a human to approve, an ETL pipeline, and evals that run in
+CI. The same container deploys to AWS Lambda with DynamoDB, Azure Container Apps and Kubernetes
+(Helm), all through Terraform and GitHub Actions with OIDC, so no cloud keys are stored anywhere.
+
+| | |
+|---|---|
+| **29 / 29** | golden-set tasks, live on Claude Sonnet 5.5 against the hardened agent; two independent runs agree |
+| **27 / 27** | prompt-injection attacks blocked live; the same frozen suite blocked 14 / 27 before hardening |
+| **63 → 0** | High/Critical image findings after moving the server to an Alpine base |
+| **2 clouds** | live on AWS and Azure, checked after every deploy: 401 without a token, read token refused on writes |
+
+Built in one session, 2026-12-18 20:30 to 2026-12-19 01:49, 42 commits. Every number traces to
+its [session log](https://github.com/nickbroyzer/ai-ops-platform/blob/main/docs/SESSION-LOG.md),
+and its README lists the limits.
+
 ## Seven verified numbers
 
 Inventory metrics are dated November 17, 2026, re-derived at commit `4772472b` with the
